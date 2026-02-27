@@ -1,0 +1,35 @@
+<!doctype html>
+<body>
+<label>Enter a Number:</label>
+<input type="number" id="rose">
+<button type="submit" onclick="check()">answer</button>
+<script>
+function check(){
+let a=document.getElementById("rose").value;
+
+
+if(a>=90 && a<=100)
+{
+document.write("Grade A");
+}
+else if(a>=80 && a<90)
+{
+document.write("Grade B");
+}
+else if(a>=50 && a<=60)
+{
+document.write("Grade C");
+}
+else if(a>=40 && a<=50)
+{
+document.write("PASS");
+}
+else
+{
+document.write("FAIL");
+}
+}
+</script>
+
+</body>
+</html>
